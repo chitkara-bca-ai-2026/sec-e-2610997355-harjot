@@ -1,0 +1,36 @@
+h1{
+    font-family: Arial;
+    font-size: 30px;
+    color: darkblue;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+h2{
+    font-size: 20px;
+    font-style: italic ;
+    letter-spacing: 2px;
+}
+p{
+    font-family: Georgia;
+    font-size: 16px;
+    line-height: 1.8;
+    text-align: justify;
+}
+#ea{
+    text-decoration: underline;
+}
+#d{
+    text-align: center;
+    text-transform: capitalize ;
+    color: darkgreen;
+}
+.ep{
+    border: 2px solid black;
+    margin: 20px;
+    padding: 15px
+}
+.ed{
+    border: 1px dashed gray;
+    padding: 15 px;
+    margin-top: 10px;
+}

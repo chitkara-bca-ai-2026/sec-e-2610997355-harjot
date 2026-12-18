@@ -1,0 +1,21 @@
+#en{color: blue;
+
+}
+#v{
+    color: red;
+}
+p{
+    color: darkgreen;
+}
+.x{
+ background-color: lightyellow;
+}
+#h{
+    background-color: lightblue;
+}
+*{
+    color: darkgray;
+}
+h1,p{
+    background-color: lightgrey;
+}
